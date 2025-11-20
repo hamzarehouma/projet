@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="center">
+
+    <TextView
+        android:id="@+id/tvResultTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Résultat de la partie"
+        android:textSize="@dimen/text_size_large"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginBottom="16dp" />
+
+    <TextView
+        android:id="@+id/tvResultMessage"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Le joueur X a gagné !"
+        android:textSize="@dimen/text_size_medium"
+        android:gravity="center"
+        android:layout_marginBottom="24dp" />
+
+    <Button
+        android:id="@+id/btnNextGame"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Partie suivante"
+        android:layout_marginBottom="8dp" />
+
+    <Button
+        android:id="@+id/btnSaveTournament"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/save_tournament"
+        android:layout_marginBottom="8dp" />
+
+    <Button
+        android:id="@+id/btnBackToHome"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/back_to_home" />
+
+</LinearLayout>

@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="@color/background_color">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_marginBottom="16dp">
+
+        <TextView
+            android:id="@+id/tvGameInfo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Partie 1 / 5"
+            android:textSize="@dimen/text_size_medium"
+            android:textStyle="bold"
+            android:gravity="center" />
+
+        <TextView
+            android:id="@+id/tvCurrentPlayer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Tour: X"
+            android:textSize="@dimen/text_size_small"
+            android:gravity="center"
+            android:layout_marginTop="8dp" />
+
+    </LinearLayout>
+
+    <androidx.gridlayout.widget.GridLayout
+        android:id="@+id/gridLayout"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:columnCount="3"
+        android:rowCount="3"
+        android:background="@color/grid_color" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="24dp"
+        android:gravity="center">
+
+        <TextView
+            android:id="@+id/tvScoreX"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="X: 0"
+            android:textSize="@dimen/text_size_medium"
+            android:gravity="center"
+            android:textColor="@color/x_color" />
+
+        <TextView
+            android:id="@+id/tvDraws"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Nuls: 0"
+            android:textSize="@dimen/text_size_medium"
+            android:gravity="center" />
+
+        <TextView
+            android:id="@+id/tvScoreO"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="O: 0"
+            android:textSize="@dimen/text_size_medium"
+            android:gravity="center"
+            android:textColor="@color/o_color" />
+
+    </LinearLayout>
+
+</LinearLayout>
